@@ -14,3 +14,6 @@ graphify-out/graph.html
 /vite.config.js
 /vite.config.d.ts
 .codex/
+.wrangler/
+.dev.vars
+.dev.vars.*
