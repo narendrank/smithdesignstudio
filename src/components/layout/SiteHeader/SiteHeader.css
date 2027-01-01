@@ -1,0 +1,56 @@
+.app-shell .site-header { position: sticky; top: 0; }
+.site-header .utility-bar { height: 26px; justify-content: flex-end; }
+.site-header .utility-bar .icon-button,
+.site-header .mobile-menu-button { height: 24px; }
+.site-header .mobile-menu-button { margin-right: auto; align-items: center; }
+.site-header .main-navigation { position: static; }
+.site-header .nav-inner a {
+  transition: color 180ms ease, background-color 180ms ease;
+  padding-block: .45rem;
+}
+main [id] { scroll-margin-top: 88px; }
+.app-shell .site-header { transition: background-color 240ms ease, color 240ms ease; }
+.app-shell .site-header-over-hero { margin-bottom: -76px; }
+.app-shell .site-header-blended {
+  color: white;
+  background: linear-gradient(#101d2bc9, #101d2b32);
+  border-bottom-color: transparent;
+}
+.site-header-blended .main-navigation { background: transparent; border-top-color: #ffffff30; }
+.site-header-blended .nav-inner a,
+.site-header-blended .utility-actions .icon-button:hover { color: white; }
+.site-header .nav-inner a { padding-inline: .5rem; }
+.site-header .nav-inner {
+  justify-content: flex-start;
+  gap: clamp(.35rem, 1.4vw, 1.25rem);
+}
+.site-header .nav-inner .menu-logo {
+  margin-inline-end: auto;
+  padding: 0;
+  flex: none;
+}
+.menu-logo img {
+  display: block;
+  width: auto;
+  height: 45px;
+  max-height: 45px;
+  transition: filter 240ms ease;
+}
+.site-header-blended .menu-logo img { filter: grayscale(1) invert(1); }
+.site-header .nav-inner .menu-logo:is(:hover, :focus-visible) { background: transparent; }
+.site-header .nav-inner a[aria-current] { text-decoration: underline; text-underline-offset: .35em; }
+.site-header .nav-inner a:is(:hover, :focus-visible) { background: #173b7218; }
+.site-header-blended .nav-inner a:is(:hover, :focus-visible) { background: #ffffff35; }
+.site-header-blended .mobile-drawer { color: #202326; }
+@media (max-width: 760px) {
+  .site-header .utility-bar { height: 24px; }
+  .app-shell .site-header-over-hero { margin-bottom: -74px; }
+  .site-header .main-navigation { display: block; }
+  .site-header .nav-inner > a:not(.menu-logo) { display: none; }
+  .site-header .mobile-drawer:not(.mobile-drawer-open) { visibility: hidden; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:root { scroll-behavior: auto; }
+  .site-header .main-navigation, .site-header .mobile-drawer { transition: none; }
+  .menu-logo img { transition: none; }
+}

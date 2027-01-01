@@ -1,0 +1,3 @@
+import { SectionHeading } from '../../components/ui/SectionHeading';
+
+export function StorySection() { return <section className="story-section page-section"><div className="story-grid"><SectionHeading eyebrow="Our story" title="Slow craft rooted in patience, natural pigment, and human hands." copy="Nestled inside Cholamandal Artists’ Village in Injambakkam, Chennai, Smith Design Studio is a quiet sanctuary dedicated to handspun cotton, handloom weaving, and natural fermented indigo dyeing." /><div className="story-quote"><span>01</span><p>Honour the thread, respect the maker, dye with the earth.</p><a href="/about" className="text-button">Read our story <span>→</span></a></div></div></section>; }

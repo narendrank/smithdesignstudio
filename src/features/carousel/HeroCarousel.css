@@ -1,0 +1,17 @@
+.hero-carousel { background: #101d2b; }
+.hero-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 750ms ease; }
+.hero-slide[data-active='true'] { opacity: 1; }
+.hero-slide .hero-image { animation: none; transform: scale(1); }
+.hero-slide[data-active='true'] .hero-image { animation: studio-zoom 8s ease-out both; }
+.hero-carousel .hero-controls { bottom: 1.75rem; }
+.hero-carousel .hero-controls > button { border-radius: 50%; transition: background-color 180ms, color 180ms; }
+.hero-carousel .hero-controls > button:is(:hover, :focus-visible) { background: white; color: #173b72; }
+.hero-dots { display: flex; }
+.hero-carousel .hero-dots button { width: 24px; height: 28px; border: 0; }
+.hero-dots button::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: #ffffff70; transition: background-color 180ms; }
+.hero-dots button[aria-current='true']::before { background: white; }
+@keyframes studio-zoom { to { transform: scale(1.07); } }
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide { transition: none; }
+  .hero-slide[data-active='true'] .hero-image { animation: none; }
+}

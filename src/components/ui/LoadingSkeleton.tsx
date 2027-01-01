@@ -1,0 +1,1 @@
+export function LoadingSkeleton({ fullScreen = false }: { fullScreen?: boolean }) { return <div className={fullScreen ? 'loading-screen' : 'loading-skeleton'} role="status" aria-label="Loading"><span /><span /><span /></div>; }

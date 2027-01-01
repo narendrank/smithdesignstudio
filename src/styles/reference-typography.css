@@ -1,0 +1,31 @@
+:root {
+  font-family: 'Nunito Sans', Lato, sans-serif;
+}
+
+.wordmark, .drawer-links, .hero-content h1, .section-heading h2,
+.story-quote p, .enquiry-section h2, .contact-section h2, .product-meta h3,
+.drawer-header h2, .bag-item h3, .content-columns h2, .display-title,
+.workshop-list h2, .auth-card h1 {
+  font-family: inherit;
+  font-weight: 300;
+  letter-spacing: normal;
+}
+
+.section-copy, .lead-copy, .footer-copy { font-weight: 300; }
+.nav-brand { font-weight: 700; color: #173b72; }
+
+.app-shell h1 {
+  font-size: 1.875rem;
+  line-height: 1.25;
+  letter-spacing: .025em;
+}
+
+.app-shell :is(.section-heading h2, .enquiry-section h2) {
+  font-size: 1.875rem;
+  line-height: 1.25;
+}
+
+@media (min-width: 640px) {
+  .app-shell h1 { font-size: 3rem; }
+  .app-shell :is(.section-heading h2, .enquiry-section h2) { font-size: 2.25rem; }
+}
