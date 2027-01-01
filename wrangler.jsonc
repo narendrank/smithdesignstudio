@@ -1,0 +1,17 @@
+{
+  "name": "smith-design-studio",
+  "main": "api/contact-worker.mjs",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api", "/api/*"]
+  },
+  "ratelimits": [
+    {
+      "name": "CONTACT_LIMITER",
+      "namespace_id": "1",
+      "simple": { "limit": 5, "period": 60 }
+    }
+  ]
+}
